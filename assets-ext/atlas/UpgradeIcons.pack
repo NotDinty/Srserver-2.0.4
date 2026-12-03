@@ -1,0 +1,3914 @@
+
+UpgradeIcons.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+neon_blue_light
+  rotate: false
+  xy: 1, 1867
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_cyan_light
+  rotate: false
+  xy: 1, 1685
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_green_light
+  rotate: false
+  xy: 1, 1503
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_green_yellow_light
+  rotate: false
+  xy: 1, 1321
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_light_blue_light
+  rotate: false
+  xy: 1, 1139
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_orange_light
+  rotate: false
+  xy: 1, 957
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_pink_light
+  rotate: false
+  xy: 1, 775
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_pink_red_light
+  rotate: false
+  xy: 1, 593
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_purple_light
+  rotate: false
+  xy: 1, 411
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_red_light
+  rotate: false
+  xy: 1, 229
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_yellow_light
+  rotate: false
+  xy: 1, 47
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+hub_id1_icon
+  rotate: false
+  xy: 183, 1878
+  size: 178, 169
+  orig: 180, 180
+  offset: 2, 0
+  index: -1
+suspension_support_id1_icon
+  rotate: false
+  xy: 363, 1880
+  size: 179, 167
+  orig: 180, 180
+  offset: 1, 0
+  index: -1
+engine_empty_icon
+  rotate: false
+  xy: 544, 1877
+  size: 172, 170
+  orig: 180, 180
+  offset: 5, 0
+  index: -1
+engine_id1_icon
+  rotate: false
+  xy: 363, 1708
+  size: 172, 170
+  orig: 180, 180
+  offset: 5, 0
+  index: -1
+front_shaft_id1_icon
+  rotate: false
+  xy: 183, 1708
+  size: 173, 168
+  orig: 180, 180
+  offset: 4, 0
+  index: -1
+tools_size5
+  rotate: false
+  xy: 718, 1867
+  size: 160, 180
+  orig: 180, 180
+  offset: 10, 0
+  index: -1
+cardan_shaft_id1_icon
+  rotate: false
+  xy: 537, 1718
+  size: 178, 157
+  orig: 180, 180
+  offset: 2, 5
+  index: -1
+mass_balance_id1_icon
+  rotate: false
+  xy: 880, 1883
+  size: 169, 164
+  orig: 180, 180
+  offset: 3, 0
+  index: -1
+neon_green_yellow_icon
+  rotate: false
+  xy: 1051, 1897
+  size: 180, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_blue_icon
+  rotate: false
+  xy: 1233, 1897
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_cyan_icon
+  rotate: false
+  xy: 1414, 1897
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_green_icon
+  rotate: false
+  xy: 1595, 1897
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_light_blue_icon
+  rotate: false
+  xy: 1776, 1897
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+headlight_empty_icon
+  rotate: false
+  xy: 1957, 1934
+  size: 89, 113
+  orig: 180, 180
+  offset: 45, 33
+  index: -1
+spring_empty_icon
+  rotate: false
+  xy: 1957, 1838
+  size: 86, 94
+  orig: 180, 180
+  offset: 47, 43
+  index: -1
+neon_pink_icon
+  rotate: false
+  xy: 1051, 1745
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+mass_balance_empty_icon
+  rotate: false
+  xy: 880, 1719
+  size: 165, 162
+  orig: 180, 180
+  offset: 5, 1
+  index: -1
+blueprint_brake_blue
+  rotate: false
+  xy: 717, 1699
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_green
+  rotate: false
+  xy: 537, 1550
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+neon_pink_red_icon
+  rotate: false
+  xy: 183, 1556
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+blueprint_brake_orange
+  rotate: false
+  xy: 364, 1540
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+neon_purple_icon
+  rotate: false
+  xy: 183, 1404
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_red_icon
+  rotate: false
+  xy: 1232, 1745
+  size: 179, 150
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+neon_yellow_icon
+  rotate: false
+  xy: 1413, 1746
+  size: 180, 149
+  orig: 180, 180
+  offset: 0, 1
+  index: -1
+neon_orange_icon
+  rotate: false
+  xy: 1595, 1746
+  size: 179, 149
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+blueprint_brake_pad_blue
+  rotate: false
+  xy: 1776, 1729
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+radiator_id2_icon
+  rotate: false
+  xy: 1926, 1704
+  size: 118, 132
+  orig: 180, 180
+  offset: 26, 21
+  index: -1
+blueprint_brake_pad_green
+  rotate: false
+  xy: 1413, 1578
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_pad_orange
+  rotate: false
+  xy: 1563, 1578
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_pad_red
+  rotate: false
+  xy: 1713, 1561
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_pad_violet
+  rotate: false
+  xy: 1863, 1536
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_pad_white
+  rotate: false
+  xy: 1047, 1577
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_pad_yellow
+  rotate: false
+  xy: 867, 1551
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_red
+  rotate: false
+  xy: 687, 1531
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_violet
+  rotate: false
+  xy: 514, 1382
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_white
+  rotate: false
+  xy: 364, 1372
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_brake_yellow
+  rotate: false
+  xy: 183, 1236
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_blue
+  rotate: false
+  xy: 1197, 1577
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_green
+  rotate: false
+  xy: 1347, 1410
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_orange
+  rotate: false
+  xy: 1497, 1410
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_red
+  rotate: false
+  xy: 1647, 1393
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_violet
+  rotate: false
+  xy: 1797, 1368
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+wing_id2_icon
+  rotate: false
+  xy: 1947, 1404
+  size: 98, 130
+  orig: 180, 180
+  offset: 41, 19
+  index: -1
+suspension_empty_icon
+  rotate: false
+  xy: 1947, 1284
+  size: 91, 118
+  orig: 180, 180
+  offset: 43, 31
+  index: -1
+blueprint_differential_white
+  rotate: false
+  xy: 1017, 1409
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_differential_yellow
+  rotate: false
+  xy: 837, 1383
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_blue
+  rotate: false
+  xy: 664, 1363
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_green
+  rotate: false
+  xy: 514, 1214
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_orange
+  rotate: false
+  xy: 333, 1204
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_red
+  rotate: false
+  xy: 183, 1068
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_violet
+  rotate: false
+  xy: 1167, 1409
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_white
+  rotate: false
+  xy: 1317, 1242
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_disk_yellow
+  rotate: false
+  xy: 1467, 1242
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_blue
+  rotate: false
+  xy: 1617, 1225
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_green
+  rotate: false
+  xy: 1767, 1200
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+exhaust_outlet_id1_icon
+  rotate: false
+  xy: 1917, 1153
+  size: 123, 129
+  orig: 180, 180
+  offset: 25, 22
+  index: -1
+blueprint_pneumatic_suspension_orange
+  rotate: false
+  xy: 987, 1241
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_red
+  rotate: false
+  xy: 814, 1215
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_violet
+  rotate: false
+  xy: 664, 1195
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_white
+  rotate: false
+  xy: 483, 1046
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_pneumatic_suspension_yellow
+  rotate: false
+  xy: 333, 1036
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_blue
+  rotate: false
+  xy: 183, 900
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_green
+  rotate: false
+  xy: 1137, 1241
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_orange
+  rotate: false
+  xy: 1287, 1074
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_red
+  rotate: false
+  xy: 1437, 1074
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_violet
+  rotate: false
+  xy: 1587, 1057
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_white
+  rotate: false
+  xy: 1737, 1032
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_spring_yellow
+  rotate: false
+  xy: 1887, 985
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_blue
+  rotate: false
+  xy: 964, 1073
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_green
+  rotate: false
+  xy: 814, 1047
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_orange
+  rotate: false
+  xy: 1114, 1073
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_red
+  rotate: false
+  xy: 633, 1027
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_violet
+  rotate: false
+  xy: 483, 878
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_white
+  rotate: false
+  xy: 333, 868
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_suspension_yellow
+  rotate: false
+  xy: 183, 732
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_blue
+  rotate: false
+  xy: 1264, 906
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_green
+  rotate: false
+  xy: 1414, 906
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_orange
+  rotate: false
+  xy: 1564, 889
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_red
+  rotate: false
+  xy: 1714, 864
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_violet
+  rotate: false
+  xy: 1864, 817
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_white
+  rotate: false
+  xy: 964, 905
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_tires_yellow
+  rotate: false
+  xy: 1114, 905
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_blue
+  rotate: false
+  xy: 783, 879
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_green
+  rotate: false
+  xy: 633, 859
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_orange
+  rotate: false
+  xy: 483, 710
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_red
+  rotate: false
+  xy: 333, 700
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_violet
+  rotate: false
+  xy: 183, 564
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_white
+  rotate: false
+  xy: 1264, 738
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_transmission_yellow
+  rotate: false
+  xy: 1414, 738
+  size: 148, 166
+  orig: 180, 180
+  offset: 16, 8
+  index: -1
+blueprint_air_filter_blue
+  rotate: false
+  xy: 1564, 741
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_air_filter_green
+  rotate: false
+  xy: 1713, 716
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_air_filter_orange
+  rotate: false
+  xy: 1564, 593
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+rear_shaft_id1_icon
+  rotate: false
+  xy: 1862, 661
+  size: 159, 154
+  orig: 180, 180
+  offset: 11, 3
+  index: -1
+blueprint_air_filter_red
+  rotate: false
+  xy: 1713, 568
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+chip_id1_icon
+  rotate: false
+  xy: 1862, 510
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+chip_id2_icon
+  rotate: false
+  xy: 933, 754
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+blueprint_air_filter_violet
+  rotate: false
+  xy: 783, 731
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_air_filter_white
+  rotate: false
+  xy: 633, 711
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+chip_id3_icon
+  rotate: false
+  xy: 1096, 754
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+chip_id4_icon
+  rotate: false
+  xy: 932, 603
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+blueprint_air_filter_yellow
+  rotate: false
+  xy: 782, 583
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_muffler_blue
+  rotate: false
+  xy: 633, 563
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_muffler_green
+  rotate: false
+  xy: 483, 562
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_muffler_orange
+  rotate: false
+  xy: 333, 552
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_muffler_red
+  rotate: false
+  xy: 183, 416
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+chip_id5_icon
+  rotate: false
+  xy: 1095, 603
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+chip_id6_icon
+  rotate: false
+  xy: 1258, 587
+  size: 161, 149
+  orig: 180, 180
+  offset: 9, 12
+  index: -1
+tools_size4
+  rotate: false
+  xy: 1421, 588
+  size: 138, 148
+  orig: 180, 180
+  offset: 21, 15
+  index: -1
+blueprint_muffler_violet
+  rotate: false
+  xy: 1561, 445
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+disk_id9_icon
+  rotate: false
+  xy: 1421, 448
+  size: 138, 138
+  orig: 180, 180
+  offset: 21, 18
+  index: -1
+blueprint_muffler_white
+  rotate: false
+  xy: 1710, 420
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+safety_cage_id10_icon
+  rotate: false
+  xy: 1859, 368
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_id11_icon
+  rotate: false
+  xy: 931, 461
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_muffler_yellow
+  rotate: false
+  xy: 782, 435
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_blue
+  rotate: false
+  xy: 632, 415
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_green
+  rotate: false
+  xy: 482, 414
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_orange
+  rotate: false
+  xy: 332, 404
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_red
+  rotate: false
+  xy: 183, 268
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+pneumoshifter_id1_icon
+  rotate: false
+  xy: 1098, 451
+  size: 152, 150
+  orig: 180, 180
+  offset: 13, 12
+  index: -1
+safety_cage_id12_icon
+  rotate: false
+  xy: 931, 319
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_turbo_1_violet
+  rotate: false
+  xy: 781, 287
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_white
+  rotate: false
+  xy: 631, 267
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_1_yellow
+  rotate: false
+  xy: 481, 266
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_2_blue
+  rotate: false
+  xy: 332, 256
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_2_green
+  rotate: false
+  xy: 183, 120
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+safety_cage_id13_icon
+  rotate: false
+  xy: 1252, 445
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_camshafts_red
+  rotate: false
+  xy: 1419, 309
+  size: 140, 137
+  orig: 180, 180
+  offset: 17, 23
+  index: -1
+blueprint_turbo_2_orange
+  rotate: false
+  xy: 1561, 297
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_2_red
+  rotate: false
+  xy: 1710, 272
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+safety_cage_id14_icon
+  rotate: false
+  xy: 1859, 226
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_turbo_2_violet
+  rotate: false
+  xy: 1098, 303
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+safety_cage_id1_icon
+  rotate: false
+  xy: 930, 177
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_turbo_2_white
+  rotate: false
+  xy: 780, 139
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_turbo_2_yellow
+  rotate: false
+  xy: 630, 119
+  size: 147, 146
+  orig: 180, 180
+  offset: 15, 17
+  index: -1
+blueprint_center_bumper_blue
+  rotate: false
+  xy: 481, 121
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+wheelie_bar_id1_icon
+  rotate: false
+  xy: 332, 3
+  size: 165, 116
+  orig: 180, 180
+  offset: 15, 29
+  index: -1
+ecu_id1_icon
+  rotate: false
+  xy: 499, 1
+  size: 129, 118
+  orig: 180, 180
+  offset: 24, 27
+  index: -1
+exhaust_mainfold_id3_icon
+  rotate: false
+  xy: 332, 125
+  size: 143, 129
+  orig: 180, 180
+  offset: 17, 21
+  index: -1
+exhaust_outlet_id4_icon
+  rotate: false
+  xy: 183, 1
+  size: 137, 117
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+safety_cage_id2_icon
+  rotate: false
+  xy: 1247, 303
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+blueprint_center_bumper_green
+  rotate: false
+  xy: 1414, 164
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_center_bumper_orange
+  rotate: false
+  xy: 1559, 152
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_center_bumper_red
+  rotate: false
+  xy: 1704, 127
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+safety_cage_id3_icon
+  rotate: false
+  xy: 1849, 84
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_id4_icon
+  rotate: false
+  xy: 929, 35
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+brake_pad_id1_icon
+  rotate: false
+  xy: 779, 4
+  size: 148, 133
+  orig: 180, 180
+  offset: 16, 22
+  index: -1
+suspension_id109_icon
+  rotate: false
+  xy: 630, 5
+  size: 142, 112
+  orig: 180, 180
+  offset: 19, 36
+  index: -1
+safety_cage_id5_icon
+  rotate: false
+  xy: 1096, 35
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+brake_pad_id10_icon
+  rotate: false
+  xy: 1097, 185
+  size: 155, 116
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+differential_id2_icon
+  rotate: false
+  xy: 1254, 177
+  size: 145, 124
+  orig: 180, 180
+  offset: 18, 25
+  index: -1
+blueprint_center_bumper_violet
+  rotate: false
+  xy: 1263, 32
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_center_bumper_white
+  rotate: false
+  xy: 1408, 19
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_center_bumper_yellow
+  rotate: false
+  xy: 1553, 7
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+brake_pad_id4_icon
+  rotate: false
+  xy: 1698, 5
+  size: 147, 120
+  orig: 180, 180
+  offset: 14, 28
+  index: -1
+trunk_part_id1_icon
+  rotate: false
+  xy: 1847, 2
+  size: 150, 80
+  orig: 180, 180
+  offset: 15, 45
+  index: -1
+
+UpgradeIcons2.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+safety_cage_id6_icon
+  rotate: false
+  xy: 1, 1907
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_id7_icon
+  rotate: false
+  xy: 1, 1765
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_id8_icon
+  rotate: false
+  xy: 168, 1907
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_id9_icon
+  rotate: false
+  xy: 1, 1623
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_old_icon
+  rotate: false
+  xy: 168, 1765
+  size: 165, 140
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+safety_cage_empty_icon
+  rotate: false
+  xy: 335, 1916
+  size: 159, 131
+  orig: 180, 180
+  offset: 11, 24
+  index: -1
+blueprint_frame_part_blue
+  rotate: false
+  xy: 1, 1478
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_green
+  rotate: false
+  xy: 335, 1771
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_orange
+  rotate: false
+  xy: 1, 1333
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_red
+  rotate: false
+  xy: 1, 1188
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_violet
+  rotate: false
+  xy: 1, 1043
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_white
+  rotate: false
+  xy: 1, 898
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_frame_part_yellow
+  rotate: false
+  xy: 1, 753
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_blue
+  rotate: false
+  xy: 1, 608
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_green
+  rotate: false
+  xy: 1, 463
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_orange
+  rotate: false
+  xy: 1, 318
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_red
+  rotate: false
+  xy: 1, 173
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_violet
+  rotate: false
+  xy: 1, 28
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+strut_id1_icon
+  rotate: false
+  xy: 168, 1629
+  size: 151, 134
+  orig: 180, 180
+  offset: 13, 19
+  index: -1
+frame_part_id3_icon
+  rotate: false
+  xy: 496, 1920
+  size: 155, 127
+  orig: 180, 180
+  offset: 14, 23
+  index: -1
+villy_bar_empty_icon
+  rotate: false
+  xy: 653, 1918
+  size: 149, 129
+  orig: 180, 180
+  offset: 15, 24
+  index: -1
+suspension_id1_icon
+  rotate: false
+  xy: 804, 1915
+  size: 148, 132
+  orig: 180, 180
+  offset: 17, 21
+  index: -1
+suspension_id9_icon
+  rotate: false
+  xy: 954, 1915
+  size: 148, 132
+  orig: 180, 180
+  offset: 17, 21
+  index: -1
+suspension_id26_icon
+  rotate: false
+  xy: 1104, 1916
+  size: 148, 131
+  orig: 180, 180
+  offset: 14, 23
+  index: -1
+blueprint_front_bumper_white
+  rotate: false
+  xy: 1254, 1904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_front_bumper_yellow
+  rotate: false
+  xy: 1399, 1904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_blue
+  rotate: false
+  xy: 1544, 1904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_green
+  rotate: false
+  xy: 1689, 1904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_orange
+  rotate: false
+  xy: 1834, 1904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_red
+  rotate: false
+  xy: 146, 1478
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_violet
+  rotate: false
+  xy: 146, 1333
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_white
+  rotate: false
+  xy: 146, 1188
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_hood_part_yellow
+  rotate: false
+  xy: 146, 1043
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_blue
+  rotate: false
+  xy: 146, 898
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_green
+  rotate: false
+  xy: 146, 753
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_orange
+  rotate: false
+  xy: 146, 608
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_red
+  rotate: false
+  xy: 146, 463
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_violet
+  rotate: false
+  xy: 146, 318
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_white
+  rotate: false
+  xy: 146, 173
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_rear_bumper_yellow
+  rotate: false
+  xy: 146, 28
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_blue
+  rotate: false
+  xy: 291, 1484
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_green
+  rotate: false
+  xy: 291, 1339
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_orange
+  rotate: false
+  xy: 291, 1194
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_red
+  rotate: false
+  xy: 291, 1049
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_violet
+  rotate: false
+  xy: 291, 904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_white
+  rotate: false
+  xy: 291, 759
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_roof_part_yellow
+  rotate: false
+  xy: 291, 614
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_blue
+  rotate: false
+  xy: 291, 469
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_green
+  rotate: false
+  xy: 291, 324
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_orange
+  rotate: false
+  xy: 291, 179
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_red
+  rotate: false
+  xy: 291, 34
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+disk_id14_icon
+  rotate: false
+  xy: 321, 1629
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+blueprint_spoiler_violet
+  rotate: false
+  xy: 436, 1484
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_white
+  rotate: false
+  xy: 436, 1339
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_spoiler_yellow
+  rotate: false
+  xy: 436, 1194
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_blue
+  rotate: false
+  xy: 436, 1049
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_green
+  rotate: false
+  xy: 436, 904
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_orange
+  rotate: false
+  xy: 436, 759
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_red
+  rotate: false
+  xy: 436, 614
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_violet
+  rotate: false
+  xy: 436, 469
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_white
+  rotate: false
+  xy: 436, 324
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+blueprint_trunk_part_yellow
+  rotate: false
+  xy: 436, 179
+  size: 143, 143
+  orig: 180, 180
+  offset: 18, 18
+  index: -1
+rim_part_2_icon
+  rotate: false
+  xy: 436, 38
+  size: 141, 139
+  orig: 180, 180
+  offset: 20, 18
+  index: -1
+brake_pad_id8_icon
+  rotate: false
+  xy: 1104, 1801
+  size: 148, 113
+  orig: 180, 180
+  offset: 15, 36
+  index: -1
+brake_pad_id2_icon
+  rotate: false
+  xy: 1254, 1789
+  size: 152, 113
+  orig: 180, 180
+  offset: 12, 34
+  index: -1
+brake_pad_id7_icon
+  rotate: false
+  xy: 1408, 1785
+  size: 152, 117
+  orig: 180, 180
+  offset: 15, 31
+  index: -1
+exhaust_outlet_id3_icon
+  rotate: false
+  xy: 1562, 1786
+  size: 152, 116
+  orig: 180, 180
+  offset: 10, 27
+  index: -1
+oil_cooler_empty_icon
+  rotate: false
+  xy: 1716, 1784
+  size: 150, 118
+  orig: 180, 180
+  offset: 11, 31
+  index: -1
+air_filter_id1_icon
+  rotate: false
+  xy: 1868, 1782
+  size: 131, 120
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+rim_part_3_icon
+  rotate: false
+  xy: 457, 1630
+  size: 141, 139
+  orig: 180, 180
+  offset: 20, 18
+  index: -1
+rim_part_4_icon
+  rotate: false
+  xy: 581, 1489
+  size: 141, 139
+  orig: 180, 180
+  offset: 20, 18
+  index: -1
+rim_part_5_icon
+  rotate: false
+  xy: 581, 1348
+  size: 141, 139
+  orig: 180, 180
+  offset: 20, 18
+  index: -1
+rim_part_6_icon
+  rotate: false
+  xy: 581, 1207
+  size: 141, 139
+  orig: 180, 180
+  offset: 20, 18
+  index: -1
+blueprint_ecu_orange
+  rotate: false
+  xy: 581, 1068
+  size: 141, 137
+  orig: 180, 180
+  offset: 16, 23
+  index: -1
+blueprint_ecu_red
+  rotate: false
+  xy: 581, 929
+  size: 142, 137
+  orig: 180, 180
+  offset: 15, 23
+  index: -1
+blueprint_ecu_white
+  rotate: false
+  xy: 581, 790
+  size: 141, 137
+  orig: 180, 180
+  offset: 16, 23
+  index: -1
+blueprint_camshafts_orange
+  rotate: false
+  xy: 581, 651
+  size: 138, 137
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+blueprint_camshafts_white
+  rotate: false
+  xy: 581, 512
+  size: 138, 137
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+disk_id12_icon
+  rotate: false
+  xy: 581, 373
+  size: 138, 137
+  orig: 180, 180
+  offset: 21, 19
+  index: -1
+blueprint_camshafts_blue
+  rotate: false
+  xy: 581, 234
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_camshafts_green
+  rotate: false
+  xy: 581, 95
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+bumper_center_icon
+  rotate: false
+  xy: 579, 20
+  size: 161, 73
+  orig: 180, 180
+  offset: 8, 51
+  index: -1
+brake_pad_id9_icon
+  rotate: false
+  xy: 496, 1804
+  size: 151, 114
+  orig: 180, 180
+  offset: 14, 34
+  index: -1
+oil_cooler_id1_icon
+  rotate: false
+  xy: 649, 1798
+  size: 150, 118
+  orig: 180, 180
+  offset: 11, 31
+  index: -1
+exhaust_outlet_id5_icon
+  rotate: false
+  xy: 801, 1797
+  size: 148, 116
+  orig: 180, 180
+  offset: 17, 27
+  index: -1
+brake_pad_id6_icon
+  rotate: false
+  xy: 951, 1794
+  size: 145, 119
+  orig: 180, 180
+  offset: 19, 30
+  index: -1
+blueprint_camshafts_violet
+  rotate: false
+  xy: 600, 1659
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_camshafts_yellow
+  rotate: false
+  xy: 739, 1658
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_ecu_blue
+  rotate: false
+  xy: 724, 1519
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_ecu_green
+  rotate: false
+  xy: 724, 1380
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_ecu_violet
+  rotate: false
+  xy: 724, 1241
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_ecu_yellow
+  rotate: false
+  xy: 724, 1102
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_blue
+  rotate: false
+  xy: 725, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_green
+  rotate: false
+  xy: 878, 1655
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_orange
+  rotate: false
+  xy: 863, 1516
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_red
+  rotate: false
+  xy: 863, 1377
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_violet
+  rotate: false
+  xy: 863, 1238
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id23_icon
+  rotate: false
+  xy: 863, 1102
+  size: 135, 134
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+blueprint_exhaust_mainfold_white
+  rotate: false
+  xy: 864, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_mainfold_yellow
+  rotate: false
+  xy: 1017, 1655
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_outlet_blue
+  rotate: false
+  xy: 1002, 1516
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_outlet_green
+  rotate: false
+  xy: 1002, 1377
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_outlet_orange
+  rotate: false
+  xy: 1002, 1238
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id15_icon
+  rotate: false
+  xy: 1000, 1102
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+blueprint_exhaust_outlet_red
+  rotate: false
+  xy: 1003, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+spoiler_id21_icon
+  rotate: false
+  xy: 725, 888
+  size: 159, 73
+  orig: 180, 180
+  offset: 11, 56
+  index: -1
+wing_id1_icon
+  rotate: false
+  xy: 724, 792
+  size: 158, 94
+  orig: 180, 180
+  offset: 11, 36
+  index: -1
+trunk_part_id2_icon
+  rotate: false
+  xy: 886, 881
+  size: 150, 80
+  orig: 180, 180
+  offset: 15, 45
+  index: -1
+hood_part_id1_icon
+  rotate: false
+  xy: 884, 788
+  size: 149, 91
+  orig: 180, 180
+  offset: 16, 43
+  index: -1
+air_filter_empty_icon
+  rotate: false
+  xy: 1038, 846
+  size: 126, 115
+  orig: 180, 180
+  offset: 26, 32
+  index: -1
+air_filter_id3_icon
+  rotate: false
+  xy: 1035, 731
+  size: 135, 113
+  orig: 180, 180
+  offset: 22, 31
+  index: -1
+spring_id13_icon
+  rotate: false
+  xy: 1156, 1658
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+wing_id4_icon
+  rotate: false
+  xy: 1300, 1656
+  size: 103, 131
+  orig: 180, 180
+  offset: 42, 19
+  index: -1
+brake_pad_id5_icon
+  rotate: false
+  xy: 1405, 1656
+  size: 143, 127
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+blueprint_exhaust_outlet_violet
+  rotate: false
+  xy: 1141, 1516
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_outlet_white
+  rotate: false
+  xy: 1141, 1377
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_exhaust_outlet_yellow
+  rotate: false
+  xy: 1141, 1238
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id25_icon
+  rotate: false
+  xy: 1136, 1102
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+blueprint_intake_mainfold_blue
+  rotate: false
+  xy: 1142, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_green
+  rotate: false
+  xy: 1280, 1517
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_orange
+  rotate: false
+  xy: 1280, 1378
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_red
+  rotate: false
+  xy: 1280, 1239
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_violet
+  rotate: false
+  xy: 1419, 1517
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_white
+  rotate: false
+  xy: 1419, 1378
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intake_mainfold_yellow
+  rotate: false
+  xy: 1419, 1239
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+camshafts_empty_icon
+  rotate: false
+  xy: 1166, 846
+  size: 129, 115
+  orig: 180, 180
+  offset: 26, 30
+  index: -1
+air_filter_id6_icon
+  rotate: false
+  xy: 1172, 717
+  size: 134, 127
+  orig: 180, 180
+  offset: 21, 22
+  index: -1
+trunk_part_id3_icon
+  rotate: false
+  xy: 724, 710
+  size: 150, 80
+  orig: 180, 180
+  offset: 15, 45
+  index: -1
+blueprint_intercooler_blue
+  rotate: false
+  xy: 721, 571
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intercooler_green
+  rotate: false
+  xy: 721, 432
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+trunk_part_id4_icon
+  rotate: false
+  xy: 876, 706
+  size: 150, 80
+  orig: 180, 180
+  offset: 15, 45
+  index: -1
+blueprint_intercooler_orange
+  rotate: false
+  xy: 860, 567
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intercooler_red
+  rotate: false
+  xy: 860, 428
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intercooler_violet
+  rotate: false
+  xy: 721, 293
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intercooler_white
+  rotate: false
+  xy: 720, 154
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_intercooler_yellow
+  rotate: false
+  xy: 860, 289
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_cooler_blue
+  rotate: false
+  xy: 859, 150
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+radiator_id1_icon
+  rotate: false
+  xy: 742, 24
+  size: 115, 128
+  orig: 180, 180
+  offset: 28, 23
+  index: -1
+blueprint_oil_cooler_green
+  rotate: false
+  xy: 859, 11
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+brake_pad_id3_icon
+  rotate: false
+  xy: 1028, 604
+  size: 142, 125
+  orig: 180, 180
+  offset: 14, 26
+  index: -1
+air_filter_id7_icon
+  rotate: false
+  xy: 1172, 588
+  size: 134, 127
+  orig: 180, 180
+  offset: 21, 22
+  index: -1
+blueprint_oil_cooler_orange
+  rotate: false
+  xy: 999, 465
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_cooler_red
+  rotate: false
+  xy: 999, 326
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_cooler_violet
+  rotate: false
+  xy: 1138, 449
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_cooler_white
+  rotate: false
+  xy: 1138, 310
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_cooler_yellow
+  rotate: false
+  xy: 999, 187
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_injectors_blue
+  rotate: false
+  xy: 998, 48
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+rear_bumper_empty_icon
+  rotate: false
+  xy: 998, 1
+  size: 132, 45
+  orig: 180, 180
+  offset: 23, 65
+  index: -1
+blueprint_oil_injectors_green
+  rotate: false
+  xy: 1138, 171
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+camshafts_id1_icon
+  rotate: false
+  xy: 1137, 46
+  size: 140, 123
+  orig: 180, 180
+  offset: 21, 23
+  index: -1
+blueprint_oil_injectors_orange
+  rotate: false
+  xy: 1277, 449
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_injectors_red
+  rotate: false
+  xy: 1277, 310
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_injectors_violet
+  rotate: false
+  xy: 1277, 171
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_oil_injectors_white
+  rotate: false
+  xy: 1279, 32
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id24_icon
+  rotate: false
+  xy: 1272, 1102
+  size: 133, 134
+  orig: 180, 180
+  offset: 24, 20
+  index: -1
+blueprint_oil_injectors_yellow
+  rotate: false
+  xy: 1281, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id1_icon
+  rotate: false
+  xy: 1407, 1102
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 19
+  index: -1
+blueprint_pipes_blue
+  rotate: false
+  xy: 1420, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+timing_gear_empty_icon
+  rotate: false
+  xy: 1297, 846
+  size: 134, 115
+  orig: 180, 180
+  offset: 24, 25
+  index: -1
+blueprint_pipes_green
+  rotate: false
+  xy: 1308, 707
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+intake_mainfold_icon_empty
+  rotate: false
+  xy: 1308, 588
+  size: 120, 117
+  orig: 180, 180
+  offset: 31, 30
+  index: -1
+timing_gear_id1_icon
+  rotate: false
+  xy: 1433, 846
+  size: 134, 115
+  orig: 180, 180
+  offset: 24, 25
+  index: -1
+blueprint_pipes_orange
+  rotate: false
+  xy: 1447, 707
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+headlight_id3_icon
+  rotate: false
+  xy: 1430, 579
+  size: 144, 126
+  orig: 180, 180
+  offset: 16, 23
+  index: -1
+blueprint_pipes_red
+  rotate: false
+  xy: 1416, 440
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_pipes_violet
+  rotate: false
+  xy: 1416, 301
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+pipes_id1_icon
+  rotate: false
+  xy: 1416, 172
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+blueprint_pipes_white
+  rotate: false
+  xy: 1418, 33
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id16_icon
+  rotate: false
+  xy: 1544, 1102
+  size: 134, 135
+  orig: 180, 180
+  offset: 23, 19
+  index: -1
+blueprint_pipes_yellow
+  rotate: false
+  xy: 1559, 963
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+transmission_id1_icon
+  rotate: false
+  xy: 1569, 846
+  size: 124, 115
+  orig: 180, 180
+  offset: 35, 32
+  index: -1
+blueprint_radiator_blue
+  rotate: false
+  xy: 1586, 707
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+spring_id14_icon
+  rotate: false
+  xy: 1576, 576
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+blueprint_radiator_green
+  rotate: false
+  xy: 1555, 437
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id27_icon
+  rotate: false
+  xy: 1555, 301
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+blueprint_radiator_orange
+  rotate: false
+  xy: 1558, 162
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+pipes_id2_icon
+  rotate: false
+  xy: 1557, 33
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+blueprint_radiator_red
+  rotate: false
+  xy: 1694, 437
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id28_icon
+  rotate: false
+  xy: 1691, 301
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+blueprint_radiator_violet
+  rotate: false
+  xy: 1697, 162
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_radiator_white
+  rotate: false
+  xy: 1699, 23
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+spring_id128_icon
+  rotate: false
+  xy: 1720, 576
+  size: 140, 129
+  orig: 180, 180
+  offset: 17, 24
+  index: -1
+blueprint_radiator_yellow
+  rotate: false
+  xy: 1833, 437
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id29_icon
+  rotate: false
+  xy: 1827, 301
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+blueprint_westgate_blue
+  rotate: false
+  xy: 1836, 162
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_westgate_green
+  rotate: false
+  xy: 1838, 23
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+trunk_part_id5_icon
+  rotate: false
+  xy: 1562, 1704
+  size: 150, 80
+  orig: 180, 180
+  offset: 15, 45
+  index: -1
+hood_part_id2_icon
+  rotate: false
+  xy: 1714, 1691
+  size: 149, 91
+  orig: 180, 180
+  offset: 16, 43
+  index: -1
+blueprint_westgate_orange
+  rotate: false
+  xy: 1558, 1565
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_westgate_red
+  rotate: false
+  xy: 1558, 1426
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_westgate_violet
+  rotate: false
+  xy: 1558, 1287
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_westgate_white
+  rotate: false
+  xy: 1697, 1552
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+blueprint_westgate_yellow
+  rotate: false
+  xy: 1697, 1413
+  size: 137, 137
+  orig: 180, 180
+  offset: 20, 23
+  index: -1
+disk_id11_icon
+  rotate: false
+  xy: 1697, 1274
+  size: 137, 137
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id8_icon
+  rotate: false
+  xy: 1680, 1135
+  size: 137, 137
+  orig: 180, 180
+  offset: 22, 18
+  index: -1
+disk_id10_icon
+  rotate: false
+  xy: 1698, 996
+  size: 136, 137
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id13_icon
+  rotate: false
+  xy: 1865, 1644
+  size: 136, 136
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id5_icon
+  rotate: false
+  xy: 1836, 1505
+  size: 136, 137
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id7_icon
+  rotate: false
+  xy: 1836, 1366
+  size: 136, 137
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id2_icon
+  rotate: false
+  xy: 1836, 1228
+  size: 136, 136
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+hood_part_id3_icon
+  rotate: false
+  xy: 1819, 1135
+  size: 149, 91
+  orig: 180, 180
+  offset: 16, 43
+  index: -1
+disk_id17_icon
+  rotate: false
+  xy: 1836, 997
+  size: 133, 136
+  orig: 180, 180
+  offset: 24, 19
+  index: -1
+disk_id3_icon
+  rotate: false
+  xy: 1698, 858
+  size: 136, 136
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+disk_id6_icon
+  rotate: false
+  xy: 1836, 859
+  size: 136, 136
+  orig: 180, 180
+  offset: 22, 19
+  index: -1
+rim_part_0_icon
+  rotate: false
+  xy: 1725, 720
+  size: 134, 136
+  orig: 180, 180
+  offset: 23, 18
+  index: -1
+disk_id18_icon
+  rotate: false
+  xy: 1861, 722
+  size: 134, 135
+  orig: 180, 180
+  offset: 23, 19
+  index: -1
+disk_id19_icon
+  rotate: false
+  xy: 1862, 585
+  size: 134, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+
+UpgradeIcons3.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+spring_id15_icon
+  rotate: false
+  xy: 1, 1916
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+spring_id1_icon
+  rotate: false
+  xy: 1, 1785
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+spring_id5_icon
+  rotate: false
+  xy: 145, 1916
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+spring_id9_icon
+  rotate: false
+  xy: 1, 1654
+  size: 142, 129
+  orig: 180, 180
+  offset: 16, 25
+  index: -1
+disk_id20_icon
+  rotate: false
+  xy: 145, 1779
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id21_icon
+  rotate: false
+  xy: 1, 1517
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id22_icon
+  rotate: false
+  xy: 1, 1380
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id39_icon
+  rotate: false
+  xy: 1, 1243
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id43_icon
+  rotate: false
+  xy: 1, 1106
+  size: 135, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id4_icon
+  rotate: false
+  xy: 1, 969
+  size: 134, 135
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+spring_id132_icon
+  rotate: false
+  xy: 289, 1916
+  size: 140, 129
+  orig: 180, 180
+  offset: 17, 24
+  index: -1
+fender_icon
+  rotate: false
+  xy: 282, 1781
+  size: 136, 133
+  orig: 180, 180
+  offset: 26, 19
+  index: -1
+disk_id30_icon
+  rotate: false
+  xy: 1, 833
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id31_icon
+  rotate: false
+  xy: 1, 697
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id32_icon
+  rotate: false
+  xy: 1, 561
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id33_icon
+  rotate: false
+  xy: 1, 425
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id35_icon
+  rotate: false
+  xy: 1, 289
+  size: 134, 134
+  orig: 180, 180
+  offset: 24, 20
+  index: -1
+disk_id36_icon
+  rotate: false
+  xy: 1, 153
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 20
+  index: -1
+disk_id37_icon
+  rotate: false
+  xy: 1, 17
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+pipes_id3_icon
+  rotate: false
+  xy: 431, 1918
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+pipes_id4_icon
+  rotate: false
+  xy: 573, 1918
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+pipes_id5_icon
+  rotate: false
+  xy: 715, 1918
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+pipes_id6_icon
+  rotate: false
+  xy: 857, 1918
+  size: 140, 127
+  orig: 180, 180
+  offset: 18, 23
+  index: -1
+radiator_id3_icon
+  rotate: false
+  xy: 999, 1918
+  size: 139, 127
+  orig: 180, 180
+  offset: 17, 24
+  index: -1
+suspension_id10_icon
+  rotate: false
+  xy: 1140, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+suspension_id11_icon
+  rotate: false
+  xy: 1279, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+suspension_id12_icon
+  rotate: false
+  xy: 1418, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+suspension_id13_icon
+  rotate: false
+  xy: 1557, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+suspension_id14_icon
+  rotate: false
+  xy: 1696, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+suspension_id15_icon
+  rotate: false
+  xy: 1835, 1914
+  size: 137, 131
+  orig: 180, 180
+  offset: 19, 23
+  index: -1
+frame_part_id1_icon
+  rotate: false
+  xy: 145, 1653
+  size: 139, 124
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+disk_id38_icon
+  rotate: false
+  xy: 138, 1517
+  size: 134, 134
+  orig: 180, 180
+  offset: 24, 20
+  index: -1
+disk_id40_icon
+  rotate: false
+  xy: 138, 1381
+  size: 134, 134
+  orig: 180, 180
+  offset: 24, 20
+  index: -1
+disk_id42_icon
+  rotate: false
+  xy: 138, 1245
+  size: 134, 134
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id26_icon
+  rotate: false
+  xy: 138, 1110
+  size: 134, 133
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+disk_id34_icon
+  rotate: false
+  xy: 286, 1646
+  size: 134, 133
+  orig: 180, 180
+  offset: 23, 21
+  index: -1
+spring_id16_icon
+  rotate: false
+  xy: 274, 1511
+  size: 134, 133
+  orig: 180, 180
+  offset: 16, 23
+  index: -1
+spring_id23_icon
+  rotate: false
+  xy: 274, 1376
+  size: 134, 133
+  orig: 180, 180
+  offset: 16, 23
+  index: -1
+disk_id41_icon
+  rotate: false
+  xy: 274, 1241
+  size: 133, 133
+  orig: 180, 180
+  offset: 24, 21
+  index: -1
+headlight_id1_icon
+  rotate: false
+  xy: 274, 1113
+  size: 136, 126
+  orig: 180, 180
+  offset: 18, 24
+  index: -1
+hood_part_id4_icon
+  rotate: false
+  xy: 431, 1825
+  size: 149, 91
+  orig: 180, 180
+  offset: 16, 43
+  index: -1
+hood_part_id5_icon
+  rotate: false
+  xy: 582, 1825
+  size: 149, 91
+  orig: 180, 180
+  offset: 16, 43
+  index: -1
+tires_cyan
+  rotate: false
+  xy: 733, 1807
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tires_id6_icon
+  rotate: false
+  xy: 883, 1807
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+frame_part_id2_icon
+  rotate: false
+  xy: 422, 1699
+  size: 139, 124
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+frame_part_id4_icon
+  rotate: false
+  xy: 563, 1699
+  size: 139, 124
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+tires_id7_icon
+  rotate: false
+  xy: 704, 1696
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tires_id8_icon
+  rotate: false
+  xy: 854, 1696
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tools_size2
+  rotate: false
+  xy: 1033, 1818
+  size: 104, 98
+  orig: 180, 180
+  offset: 38, 41
+  index: -1
+tires_pink
+  rotate: false
+  xy: 1139, 1803
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tires_violet
+  rotate: false
+  xy: 1289, 1803
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tires_yellow
+  rotate: false
+  xy: 1439, 1803
+  size: 148, 109
+  orig: 180, 180
+  offset: 15, 33
+  index: -1
+tires_id2_icon
+  rotate: false
+  xy: 1589, 1803
+  size: 145, 109
+  orig: 180, 180
+  offset: 17, 33
+  index: -1
+spoiler_id3_icon
+  rotate: false
+  xy: 1736, 1792
+  size: 142, 120
+  orig: 180, 180
+  offset: 18, 29
+  index: -1
+brake_id1_icon
+  rotate: false
+  xy: 1880, 1791
+  size: 110, 121
+  orig: 180, 180
+  offset: 39, 29
+  index: -1
+intercooler_id1_icon
+  rotate: false
+  xy: 422, 1594
+  size: 146, 103
+  orig: 180, 180
+  offset: 16, 35
+  index: -1
+frame_part_id5_icon
+  rotate: false
+  xy: 410, 1468
+  size: 139, 124
+  orig: 180, 180
+  offset: 19, 26
+  index: -1
+muffler_id2_icon
+  rotate: false
+  xy: 570, 1584
+  size: 132, 113
+  orig: 180, 180
+  offset: 27, 29
+  index: -1
+spoiler_id1_icon
+  rotate: false
+  xy: 704, 1584
+  size: 141, 110
+  orig: 180, 180
+  offset: 17, 36
+  index: -1
+suspension_id94_icon
+  rotate: false
+  xy: 847, 1583
+  size: 140, 111
+  orig: 180, 180
+  offset: 20, 34
+  index: -1
+radiator_empty_icon
+  rotate: false
+  xy: 551, 1456
+  size: 137, 126
+  orig: 180, 180
+  offset: 4, 24
+  index: -1
+suspension_id68_icon
+  rotate: false
+  xy: 690, 1459
+  size: 135, 123
+  orig: 180, 180
+  offset: 22, 29
+  index: -1
+oil_injectors_empty_icon
+  rotate: false
+  xy: 410, 1369
+  size: 139, 97
+  orig: 180, 180
+  offset: 11, 36
+  index: -1
+suspension_id69_icon
+  rotate: false
+  xy: 409, 1244
+  size: 135, 123
+  orig: 180, 180
+  offset: 22, 29
+  index: -1
+headlight_id2_icon
+  rotate: false
+  xy: 412, 1119
+  size: 133, 123
+  orig: 180, 180
+  offset: 21, 25
+  index: -1
+wing_id3_icon
+  rotate: false
+  xy: 827, 1458
+  size: 134, 123
+  orig: 180, 180
+  offset: 21, 23
+  index: -1
+oil_injectors_id1_icon
+  rotate: false
+  xy: 551, 1357
+  size: 139, 97
+  orig: 180, 180
+  offset: 11, 36
+  index: -1
+tires_id5_icon
+  rotate: false
+  xy: 546, 1245
+  size: 140, 110
+  orig: 180, 180
+  offset: 16, 35
+  index: -1
+pipes_empty_icon
+  rotate: false
+  xy: 547, 1121
+  size: 132, 122
+  orig: 180, 180
+  offset: 24, 27
+  index: -1
+differential_icon_empty
+  rotate: false
+  xy: 692, 1354
+  size: 133, 103
+  orig: 180, 180
+  offset: 23, 43
+  index: -1
+spoiler_id12_icon
+  rotate: false
+  xy: 688, 1246
+  size: 138, 106
+  orig: 180, 180
+  offset: 24, 37
+  index: -1
+spoiler_id14_icon
+  rotate: false
+  xy: 827, 1356
+  size: 141, 100
+  orig: 180, 180
+  offset: 19, 40
+  index: -1
+tires_id4_icon
+  rotate: false
+  xy: 828, 1248
+  size: 143, 106
+  orig: 180, 180
+  offset: 16, 36
+  index: -1
+brake_id4_icon
+  rotate: false
+  xy: 963, 1458
+  size: 111, 123
+  orig: 180, 180
+  offset: 34, 27
+  index: -1
+brake_empty_icon
+  rotate: false
+  xy: 989, 1583
+  size: 120, 111
+  orig: 180, 180
+  offset: 30, 33
+  index: -1
+brake_pad_empty_icon
+  rotate: false
+  xy: 1004, 1696
+  size: 125, 109
+  orig: 180, 180
+  offset: 27, 35
+  index: -1
+tires_id3_icon
+  rotate: false
+  xy: 1131, 1696
+  size: 139, 105
+  orig: 180, 180
+  offset: 19, 36
+  index: -1
+spoiler_id6_icon
+  rotate: false
+  xy: 1111, 1581
+  size: 136, 113
+  orig: 180, 180
+  offset: 20, 36
+  index: -1
+muffler_id3_icon
+  rotate: false
+  xy: 1272, 1696
+  size: 131, 105
+  orig: 180, 180
+  offset: 23, 35
+  index: -1
+spoiler_id4_icon
+  rotate: false
+  xy: 1249, 1575
+  size: 131, 119
+  orig: 180, 180
+  offset: 23, 27
+  index: -1
+spoiler_id5_icon
+  rotate: false
+  xy: 1405, 1689
+  size: 131, 112
+  orig: 180, 180
+  offset: 21, 33
+  index: -1
+differential_id1_icon
+  rotate: false
+  xy: 1538, 1685
+  size: 130, 116
+  orig: 180, 180
+  offset: 27, 33
+  index: -1
+pneumo_empty_icon
+  rotate: false
+  xy: 1382, 1569
+  size: 130, 118
+  orig: 180, 180
+  offset: 25, 33
+  index: -1
+roof_part_empty_icon
+  rotate: false
+  xy: 1514, 1564
+  size: 129, 119
+  orig: 180, 180
+  offset: 26, 32
+  index: -1
+roof_part_id1_icon
+  rotate: false
+  xy: 1076, 1458
+  size: 129, 121
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+muffler_id1_icon
+  rotate: false
+  xy: 970, 1356
+  size: 130, 100
+  orig: 180, 180
+  offset: 20, 43
+  index: -1
+air_filter_id4_icon
+  rotate: false
+  xy: 973, 1246
+  size: 130, 108
+  orig: 180, 180
+  offset: 25, 33
+  index: -1
+intercooler_empty_icon
+  rotate: false
+  xy: 1102, 1356
+  size: 123, 100
+  orig: 180, 180
+  offset: 28, 36
+  index: -1
+air_filter_id5_icon
+  rotate: false
+  xy: 1105, 1246
+  size: 130, 108
+  orig: 180, 180
+  offset: 25, 33
+  index: -1
+transmission_icon_empty
+  rotate: false
+  xy: 1207, 1458
+  size: 115, 115
+  orig: 180, 180
+  offset: 32, 32
+  index: -1
+neon_disk_empty_icon
+  rotate: false
+  xy: 1227, 1356
+  size: 109, 100
+  orig: 180, 180
+  offset: 31, 40
+  index: -1
+air_filter_id2_icon
+  rotate: false
+  xy: 1237, 1244
+  size: 117, 110
+  orig: 180, 180
+  offset: 27, 32
+  index: -1
+cardan_shaft_empty_icon
+  rotate: false
+  xy: 1324, 1458
+  size: 124, 109
+  orig: 180, 180
+  offset: 27, 36
+  index: -1
+spoiler_id18_icon
+  rotate: false
+  xy: 1338, 1358
+  size: 123, 98
+  orig: 180, 180
+  offset: 25, 41
+  index: -1
+brake_id2_icon
+  rotate: false
+  xy: 1356, 1235
+  size: 112, 121
+  orig: 180, 180
+  offset: 32, 29
+  index: -1
+muffler_empty_icon
+  rotate: false
+  xy: 1450, 1458
+  size: 125, 104
+  orig: 180, 180
+  offset: 28, 38
+  index: -1
+frame_part_empty_icon
+  rotate: false
+  xy: 1463, 1363
+  size: 129, 93
+  orig: 180, 180
+  offset: 25, 42
+  index: -1
+bumper_rear_icon
+  rotate: false
+  xy: 1470, 1235
+  size: 124, 126
+  orig: 180, 180
+  offset: 26, 24
+  index: -1
+tires_id1_icon
+  rotate: false
+  xy: 1670, 1680
+  size: 130, 110
+  orig: 180, 180
+  offset: 22, 35
+  index: -1
+roof_part_id2_icon
+  rotate: false
+  xy: 1645, 1557
+  size: 129, 121
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+roof_part_id3_icon
+  rotate: false
+  xy: 1802, 1668
+  size: 129, 121
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+roof_part_id4_icon
+  rotate: false
+  xy: 1776, 1545
+  size: 129, 121
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+brake_id3_icon
+  rotate: false
+  xy: 1933, 1663
+  size: 111, 126
+  orig: 180, 180
+  offset: 33, 28
+  index: -1
+roof_part_id5_icon
+  rotate: false
+  xy: 1907, 1540
+  size: 129, 121
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+spoiler_id22_icon
+  rotate: false
+  xy: 1577, 1472
+  size: 135, 83
+  orig: 180, 180
+  offset: 24, 48
+  index: -1
+hood_part_empty_icon
+  rotate: false
+  xy: 1594, 1363
+  size: 126, 107
+  orig: 180, 180
+  offset: 27, 34
+  index: -1
+exhaust_outlet_id2_icon
+  rotate: false
+  xy: 1596, 1238
+  size: 128, 123
+  orig: 180, 180
+  offset: 20, 22
+  index: -1
+spoiler_id20_icon
+  rotate: false
+  xy: 1714, 1475
+  size: 145, 68
+  orig: 180, 180
+  offset: 19, 55
+  index: -1
+ecu_empty_icon
+  rotate: false
+  xy: 1722, 1363
+  size: 127, 110
+  orig: 180, 180
+  offset: 26, 29
+  index: -1
+tires_empty_icon
+  rotate: false
+  xy: 1726, 1238
+  size: 123, 123
+  orig: 180, 180
+  offset: 28, 28
+  index: -1
+spoiler_id23_icon
+  rotate: false
+  xy: 1861, 1484
+  size: 146, 54
+  orig: 180, 180
+  offset: 19, 67
+  index: -1
+spoiler_id19_icon
+  rotate: false
+  xy: 1861, 1423
+  size: 138, 59
+  orig: 180, 180
+  offset: 21, 64
+  index: -1
+westgate_id10_icon
+  rotate: false
+  xy: 1851, 1299
+  size: 129, 122
+  orig: 180, 180
+  offset: 27, 25
+  index: -1
+front_bumper_empty_icon
+  rotate: false
+  xy: 1851, 1231
+  size: 133, 66
+  orig: 180, 180
+  offset: 23, 55
+  index: -1
+trunk_part_empty_icon
+  rotate: false
+  xy: 412, 1045
+  size: 133, 72
+  orig: 180, 180
+  offset: 23, 49
+  index: -1
+turbo_1_empty_icon
+  rotate: false
+  xy: 547, 1007
+  size: 129, 112
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+turbo_2_empty_icon
+  rotate: false
+  xy: 547, 1007
+  size: 129, 112
+  orig: 180, 180
+  offset: 26, 28
+  index: -1
+westgate_id7_icon
+  rotate: false
+  xy: 138, 986
+  size: 129, 122
+  orig: 180, 180
+  offset: 27, 25
+  index: -1
+westgate_id8_icon
+  rotate: false
+  xy: 137, 862
+  size: 129, 122
+  orig: 180, 180
+  offset: 27, 25
+  index: -1
+westgate_id9_icon
+  rotate: false
+  xy: 137, 738
+  size: 129, 122
+  orig: 180, 180
+  offset: 27, 25
+  index: -1
+suspension_support_empty_icon
+  rotate: false
+  xy: 137, 614
+  size: 128, 122
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+turbo_1_id10_icon
+  rotate: false
+  xy: 137, 483
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id10_icon
+  rotate: false
+  xy: 137, 483
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id11_icon
+  rotate: false
+  xy: 137, 352
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id11_icon
+  rotate: false
+  xy: 137, 352
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id1_icon
+  rotate: false
+  xy: 137, 221
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id1_icon
+  rotate: false
+  xy: 137, 221
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id2_icon
+  rotate: false
+  xy: 137, 90
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id2_icon
+  rotate: false
+  xy: 137, 90
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+spoiler_empty_icon
+  rotate: false
+  xy: 137, 1
+  size: 119, 87
+  orig: 180, 180
+  offset: 29, 45
+  index: -1
+turbo_1_id3_icon
+  rotate: false
+  xy: 259, 483
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id3_icon
+  rotate: false
+  xy: 259, 483
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id4_icon
+  rotate: false
+  xy: 259, 352
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id4_icon
+  rotate: false
+  xy: 259, 352
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id5_icon
+  rotate: false
+  xy: 259, 221
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id5_icon
+  rotate: false
+  xy: 259, 221
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id6_icon
+  rotate: false
+  xy: 259, 90
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id6_icon
+  rotate: false
+  xy: 259, 90
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+spoiler_id9_icon
+  rotate: false
+  xy: 267, 614
+  size: 113, 122
+  orig: 180, 180
+  offset: 33, 28
+  index: -1
+tools_size1
+  rotate: false
+  xy: 258, 8
+  size: 100, 80
+  orig: 180, 180
+  offset: 40, 50
+  index: -1
+pneumo_id1_icon
+  rotate: false
+  xy: 1596, 1116
+  size: 128, 120
+  orig: 180, 180
+  offset: 26, 33
+  index: -1
+spoiler_id15_icon
+  rotate: false
+  xy: 1726, 1117
+  size: 123, 119
+  orig: 180, 180
+  offset: 31, 31
+  index: -1
+pneumo_shifter_empty_icon
+  rotate: false
+  xy: 1851, 1109
+  size: 128, 120
+  orig: 180, 180
+  offset: 23, 26
+  index: -1
+spoiler_id7_icon
+  rotate: false
+  xy: 274, 992
+  size: 128, 119
+  orig: 180, 180
+  offset: 23, 30
+  index: -1
+chip_empty_icon
+  rotate: false
+  xy: 404, 924
+  size: 127, 119
+  orig: 180, 180
+  offset: 27, 30
+  index: -1
+spoiler_id2_icon
+  rotate: false
+  xy: 533, 885
+  size: 127, 120
+  orig: 180, 180
+  offset: 25, 28
+  index: -1
+brake_id5_icon
+  rotate: false
+  xy: 662, 878
+  size: 109, 127
+  orig: 180, 180
+  offset: 37, 27
+  index: -1
+front_shaft_empty_icon
+  rotate: false
+  xy: 678, 1007
+  size: 117, 112
+  orig: 180, 180
+  offset: 33, 28
+  index: -1
+spoiler_id11_icon
+  rotate: false
+  xy: 681, 1121
+  size: 118, 121
+  orig: 180, 180
+  offset: 30, 27
+  index: -1
+exhaust_mainfold_id1_icon
+  rotate: false
+  xy: 773, 878
+  size: 116, 127
+  orig: 180, 180
+  offset: 26, 20
+  index: -1
+spoiler_id17_icon
+  rotate: false
+  xy: 797, 1007
+  size: 116, 112
+  orig: 180, 180
+  offset: 34, 33
+  index: -1
+exhaust_mainfold_empty_icon
+  rotate: false
+  xy: 801, 1121
+  size: 119, 123
+  orig: 180, 180
+  offset: 32, 25
+  index: -1
+spoiler_id8_icon
+  rotate: false
+  xy: 922, 1125
+  size: 127, 119
+  orig: 180, 180
+  offset: 27, 30
+  index: -1
+intake_mainfold_id1_icon
+  rotate: false
+  xy: 1051, 1124
+  size: 121, 120
+  orig: 180, 180
+  offset: 30, 26
+  index: -1
+westgate_id4_icon
+  rotate: false
+  xy: 1174, 1126
+  size: 124, 116
+  orig: 180, 180
+  offset: 29, 27
+  index: -1
+center_bumper_empty_icon
+  rotate: false
+  xy: 1300, 1122
+  size: 126, 111
+  orig: 180, 180
+  offset: 27, 34
+  index: -1
+westgate_id5_icon
+  rotate: false
+  xy: 1428, 1117
+  size: 124, 116
+  orig: 180, 180
+  offset: 29, 27
+  index: -1
+exhaust_mainfold_id2_icon
+  rotate: false
+  xy: 891, 878
+  size: 118, 127
+  orig: 180, 180
+  offset: 27, 22
+  index: -1
+westgate_id6_icon
+  rotate: false
+  xy: 922, 1007
+  size: 124, 116
+  orig: 180, 180
+  offset: 29, 27
+  index: -1
+intake_mainfold_id2_icon
+  rotate: false
+  xy: 1048, 1002
+  size: 121, 120
+  orig: 180, 180
+  offset: 30, 26
+  index: -1
+turbo_1_id7_icon
+  rotate: false
+  xy: 1011, 871
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id7_icon
+  rotate: false
+  xy: 1011, 871
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_1_id8_icon
+  rotate: false
+  xy: 1133, 871
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id8_icon
+  rotate: false
+  xy: 1133, 871
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+hub_empty_icon
+  rotate: false
+  xy: 1171, 1002
+  size: 120, 120
+  orig: 180, 180
+  offset: 31, 29
+  index: -1
+intake_mainfold_id3_icon
+  rotate: false
+  xy: 1293, 1000
+  size: 121, 120
+  orig: 180, 180
+  offset: 30, 26
+  index: -1
+intake_mainfold_id4_icon
+  rotate: false
+  xy: 1416, 995
+  size: 121, 120
+  orig: 180, 180
+  offset: 30, 26
+  index: -1
+turbo_1_id9_icon
+  rotate: false
+  xy: 1255, 869
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+turbo_2_id9_icon
+  rotate: false
+  xy: 1255, 869
+  size: 120, 129
+  orig: 180, 180
+  offset: 31, 22
+  index: -1
+wheel_part_empty_icon
+  rotate: false
+  xy: 1377, 873
+  size: 120, 120
+  orig: 180, 180
+  offset: 30, 30
+  index: -1
+disk_empty_icon
+  rotate: false
+  xy: 1539, 995
+  size: 119, 119
+  orig: 180, 180
+  offset: 30, 29
+  index: -1
+exhaust_outlet_empty_icon
+  rotate: false
+  xy: 1499, 867
+  size: 115, 126
+  orig: 180, 180
+  offset: 34, 26
+  index: -1
+wing_id5_icon
+  rotate: false
+  xy: 268, 738
+  size: 111, 127
+  orig: 180, 180
+  offset: 28, 19
+  index: -1
+westgate_id1_icon
+  rotate: false
+  xy: 268, 867
+  size: 117, 117
+  orig: 180, 180
+  offset: 32, 27
+  index: -1
+brake_id6_icon
+  rotate: false
+  xy: 1660, 989
+  size: 113, 125
+  orig: 180, 180
+  offset: 39, 28
+  index: -1
+westgate_id2_icon
+  rotate: false
+  xy: 1616, 870
+  size: 117, 117
+  orig: 180, 180
+  offset: 32, 27
+  index: -1
+spoiler_id16_icon
+  rotate: false
+  xy: 387, 821
+  size: 120, 101
+  orig: 180, 180
+  offset: 28, 39
+  index: -1
+westgate_id3_icon
+  rotate: false
+  xy: 1775, 990
+  size: 117, 117
+  orig: 180, 180
+  offset: 32, 27
+  index: -1
+tools_size3
+  rotate: false
+  xy: 1894, 989
+  size: 111, 118
+  orig: 180, 180
+  offset: 35, 30
+  index: -1
+spoiler_id10_icon
+  rotate: false
+  xy: 509, 772
+  size: 119, 111
+  orig: 180, 180
+  offset: 31, 34
+  index: -1
+spoiler_id13_icon
+  rotate: false
+  xy: 630, 762
+  size: 119, 114
+  orig: 180, 180
+  offset: 35, 33
+  index: -1
+bumper_front_icon
+  rotate: false
+  xy: 751, 761
+  size: 109, 115
+  orig: 180, 180
+  offset: 36, 32
+  index: -1
+westgate_empty_icon
+  rotate: false
+  xy: 862, 768
+  size: 113, 108
+  orig: 180, 180
+  offset: 36, 36
+  index: -1
+neon_empty_icon
+  rotate: false
+  xy: 977, 760
+  size: 108, 109
+  orig: 180, 180
+  offset: 36, 34
+  index: -1
