@@ -1,0 +1,363 @@
+{
+  "questDatabase": {
+    "items": [
+      {
+        "id": 7,
+        "maxCounter": 3,
+        "ico": "icon_beer",
+        "name": "Railgun master",
+        "desc": "Обменяй валюту 3 раза",
+        "exp": 5,
+        "type": "DAILY",
+        "money": {
+          "money": 3000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 10
+        },
+        "handlers": ["EXCHANGE"],
+        "postprocessors": ["FUEL"],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 2
+      },
+      {
+        "id": 8,
+        "maxCounter": 3,
+        "ico": "icon_flag",
+        "name": "Гонщик",
+        "desc": "Проедь 3 гонки",
+        "exp": 10,
+        "type": "DAILY",
+        "money": {
+          "money": 1500,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 5
+        },
+        "handlers": ["DEFAULT_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 9,
+        "maxCounter": 5,
+        "ico": "icon_cup",
+        "name": "Победитель",
+        "desc": "Победи в 5 гонках",
+        "exp": 15,
+        "type": "DAILY",
+        "money": {
+          "money": 2500,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 20
+        },
+        "handlers": ["WIN_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 10,
+        "maxCounter": 1,
+        "ico": "icon_stopwatch",
+        "name": "Чат-гонщик",
+        "desc": "Проедь 1 чат-гонку",
+        "exp": 3,
+        "type": "DAILY",
+        "money": {
+          "money": 1000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 5
+        },
+        "handlers": ["CHAT_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 11,
+        "maxCounter": 3,
+        "ico": "icon_engine",
+        "name": "Механик",
+        "desc": "Прокачай двигатель 3 раза",
+        "exp": 3,
+        "type": "DAILY",
+        "money": {
+          "money": 1000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["UPGRADE_ENGINE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 12,
+        "maxCounter": 3,
+        "ico": "icon_blueprint",
+        "name": "Крафтер",
+        "desc": "Скрафти 3 детали",
+        "exp": 10,
+        "type": "DAILY",
+        "money": {
+          "money": 1000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 25
+        },
+        "handlers": ["CRAFT_UPGRADE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 13,
+        "maxCounter": 1,
+        "ico": "icon_money",
+        "name": "Богач",
+        "desc": "Купи что-нибудь в магазине",
+        "exp": 50,
+        "type": "DAILY",
+        "money": {
+          "money": 1200,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 8
+        },
+        "handlers": ["INAPP_PURCHASE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 14,
+        "maxCounter": 1,
+        "ico": "icon_sun",
+        "name": "Ежедневный вход",
+        "desc": "Зайди в игру сегодня",
+        "exp": 5,
+        "type": "DAILY",
+        "money": {
+          "money": 1000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 5
+        },
+        "handlers": ["LOGIN"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 15,
+        "maxCounter": 18,
+        "ico": "icon_flag",
+        "name": "Марафонец",
+        "desc": "Проедь 18 гонок",
+        "exp": 20,
+        "type": "DAILY",
+        "money": {
+          "money": 2000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 10
+        },
+        "handlers": ["DEFAULT_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 16,
+        "maxCounter": 10,
+        "ico": "icon_cup",
+        "name": "Победитель II",
+        "desc": "Победи в 10 гонках",
+        "exp": 10,
+        "type": "DAILY",
+        "money": {
+          "money": 1500,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["WIN_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 17,
+        "maxCounter": 2,
+        "ico": "icon_wheel",
+        "name": "Гонщик на время",
+        "desc": "Проедь 2 гонки на время",
+        "exp": 15,
+        "type": "DAILY",
+        "money": {
+          "money": 2000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 10
+        },
+        "handlers": ["TIME_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 18,
+        "maxCounter": 1,
+        "ico": "icon_cup",
+        "name": "Рейтинг-боец",
+        "desc": "Проедь 1 рейтинговые гонки",
+        "exp": 20,
+        "type": "DAILY",
+        "money": {
+          "money": 2500,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["RATING_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 19,
+        "maxCounter": 1,
+        "ico": "icon_upgrade_points",
+        "name": "Турнирщик",
+        "desc": "Проедь 1 турнирную гонку",
+        "exp": 30,
+        "type": "DAILY",
+        "money": {
+          "money": 3000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 30
+        },
+        "handlers": ["TOURNAMENT_RACE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 20,
+        "maxCounter": 1,
+        "ico": "icon_canister",
+        "name": "Заправщик",
+        "desc": "Купи топливо 1 раза",
+        "exp": 10,
+        "type": "DAILY",
+        "money": {
+          "money": 1500,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 10
+        },
+        "handlers": ["EXCHANGE"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 21,
+        "maxCounter": 3,
+        "ico": "icon_sunset",
+        "name": "Вечерний гонщик",
+        "desc": "Проедь 3 гонки вечером",
+        "exp": 20,
+        "type": "DAILY",
+        "money": {
+          "money": 2000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["EVENING"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 22,
+        "maxCounter": 3,
+        "ico": "icon_dawn",
+        "name": "Утренний гонщик",
+        "desc": "Проедь 3 гонки утром",
+        "exp": 20,
+        "type": "DAILY",
+        "money": {
+          "money": 2000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["MORNING"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      },
+      {
+        "id": 23,
+        "maxCounter": 3,
+        "ico": "icon_crescent",
+        "name": "Ночной гонщик",
+        "desc": "Проедь 3 гонки ночью",
+        "exp": 20,
+        "type": "DAILY",
+        "money": {
+          "money": 2000,
+          "gold": 0,
+          "tournamentPoints": 0,
+          "topPoints": 0,
+          "upgradePoints": 15
+        },
+        "handlers": ["NIGHT"],
+        "postprocessors": [],
+        "showTime": -1,
+        "hideTime": -1,
+        "lootId": 0
+      }
+    ]
+  }
+}

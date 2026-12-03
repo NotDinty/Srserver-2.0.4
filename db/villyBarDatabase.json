@@ -1,0 +1,142 @@
+{
+  "villyBarDatabase": {
+    "items": [
+      {
+        "base": {
+          "baseId": 1,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 350000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "strut_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 0,
+        "width": 0,
+        "image": "",
+        "isStrut": true
+      },
+      {
+        "base": {
+          "baseId": 2,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 5.0,
+        "width": 0.6,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 3,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 6.0,
+        "width": 0.7,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 4,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 7.0,
+        "width": 0.8,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 5,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 8.0,
+        "width": 0.9,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 6,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 1,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 9.0,
+        "width": 1.0,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 7,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 0,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 12.0,
+        "width": 1.2,
+        "image": "rack",
+        "isStrut": false
+      },
+      {
+        "base": {
+          "baseId": 8,
+          "min": 0,
+          "max": 0,
+          "price": { "money": 280000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 },
+          "icon": "wheelie_bar_id1",
+          "shopIndex": 0,
+          "grade": "WHITE",
+          "control": 0,
+          "level": 0
+        },
+        "mass": 13.0,
+        "width": 1.3,
+        "image": "rack",
+        "isStrut": false
+      }
+    ]
+  }
+}

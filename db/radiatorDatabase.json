@@ -1,0 +1,9 @@
+{
+  "radiatorDatabase": {
+    "items": [
+      { "base": { "baseId": 1, "weight": -0.3, "min": 0, "max": 0, "price": { "money": 43000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "radiator_id1", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 5 },
+      { "base": { "baseId": 2, "weight": -0.3, "min": 0, "max": 0, "price": { "money": 58000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "radiator_id2", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 8 },
+      { "base": { "baseId": 3, "weight": -0.3, "min": 0, "max": 0, "price": { "money": 0, "gold": 230, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "radiator_id3", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 10 }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "oilCoolerDatabase": {
+    "items": [
+      { "base": { "baseId": 1, "weight": 0, "min": 0, "max": 0, "price": { "money": 36000, "gold": 0, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "oil_cooler_id1", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 5 },
+      { "base": { "baseId": 2, "weight": 0, "min": 0, "max": 0, "price": { "money": 0, "gold": 150, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "oil_cooler_id1", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 8 },
+      { "base": { "baseId": 3, "weight": 0, "min": 0, "max": 0, "price": { "money": 0, "gold": 200, "tournamentPoints": 0, "topPoints": 0, "upgradePoints": 0 }, "icon": "oil_cooler_id1", "shopIndex": 1, "grade": "WHITE", "control": 0, "level": 10 }, "coolingRatio": 10 }
+    ]
+  }
+}

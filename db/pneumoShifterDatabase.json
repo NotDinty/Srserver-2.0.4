@@ -1,0 +1,34 @@
+{
+  "pneumoShifterDatabase": {
+    "items": [
+      {
+        "base": {
+          "baseId": 1,
+          "price": {
+            "money": 0,
+            "gold": 0,
+            "topPoints": 0,
+            "tournamentPoints": 1500,
+            "upgradePoints": 0
+          },
+          "icon": "pneumoshifter_id1",
+          "shopIndex": 1
+        }
+      },
+      {
+        "base": {
+          "baseId": 2,
+          "price": {
+            "money": 0,
+            "gold": 300,
+            "topPoints": 0,
+            "tournamentPoints": 0,
+            "upgradePoints": 0
+          },
+          "icon": "pneumoshifter_id1",
+          "shopIndex": 1
+        }
+      }
+    ]
+  }
+}
